@@ -1,0 +1,200 @@
+[
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_C.rsp -g -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\glad.c.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\glad.c",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/glad.c",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/glad.c.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\stb_image.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\stb_image.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/stb_image.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/stb_image.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\imgui\\imgui.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/imgui/imgui.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_demo.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\imgui\\imgui_demo.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/imgui/imgui_demo.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_demo.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_draw.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\imgui\\imgui_draw.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/imgui/imgui_draw.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_draw.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_impl_glfw.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\imgui\\imgui_impl_glfw.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/imgui/imgui_impl_glfw.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_impl_glfw.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_impl_opengl3.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\imgui\\imgui_impl_opengl3.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/imgui/imgui_impl_opengl3.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_impl_opengl3.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_stdlib.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\imgui\\imgui_stdlib.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/imgui/imgui_stdlib.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_stdlib.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_tables.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\imgui\\imgui_tables.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/imgui/imgui_tables.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_tables.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\imgui\\imgui_widgets.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\imgui\\imgui_widgets.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/imgui/imgui_widgets.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/imgui/imgui_widgets.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\implementation\\Drawer.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\implementation\\Drawer.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/implementation/Drawer.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/implementation/Drawer.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\implementation\\OpenGlShape.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\implementation\\OpenGlShape.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/implementation/OpenGlShape.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/implementation/OpenGlShape.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\implementation\\SharedModule.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\implementation\\SharedModule.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/implementation/SharedModule.cpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/implementation/SharedModule.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -x c++ -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\abstraction\\OpenGlShape.hpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\abstraction\\OpenGlShape.hpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/abstraction/OpenGlShape.hpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/abstraction/OpenGlShape.hpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -x c++ -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\abstraction\\Drawer.hpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\abstraction\\Drawer.hpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/abstraction/Drawer.hpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/abstraction/Drawer.hpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\OpenGL.SharedModule.dir\\includes_CXX.rsp -x c++ -g -std=gnu++20 -o CMakeFiles\\OpenGL.SharedModule.dir\\OpenGL.SharedModule\\src\\abstraction\\SharedModule.hpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\abstraction\\SharedModule.hpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/abstraction/SharedModule.hpp",
+  "output": "CMakeFiles/OpenGL.SharedModule.dir/OpenGL.SharedModule/src/abstraction/SharedModule.hpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\Main.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\Main.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/Main.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/Main.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\core\\CameraRig.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\core\\CameraRig.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/core/CameraRig.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/core/CameraRig.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\core\\Collision.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\core\\Collision.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/core/Collision.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/core/Collision.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\core\\Renderer.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\core\\Renderer.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/core/Renderer.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/core/Renderer.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\core\\Shape.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\core\\Shape.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/core/Shape.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/core/Shape.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\CabinHouse.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\CabinHouse.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/CabinHouse.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\HelmetHouse.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\HelmetHouse.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/HelmetHouse.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\Rocket.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\Rocket.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Rocket.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\Seabed.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\Seabed.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Seabed.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\ShellHouse.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\ShellHouse.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/ShellHouse.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\Submarine.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\Submarine.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Submarine.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\TowerHouse.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\TowerHouse.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/TowerHouse.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\World.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\World.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/World.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\tools\\Cube.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\tools\\Cube.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Cube.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\tools\\Polygon.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\tools\\Polygon.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Polygon.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\tools\\Textures.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\tools\\Textures.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Textures.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/tools/Textures.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles\\GLProject.dir\\includes_C.rsp -g -o CMakeFiles\\GLProject.dir\\OpenGL.SharedModule\\src\\glad.c.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\OpenGL.SharedModule\\src\\glad.c",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/glad.c",
+  "output": "CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.obj"
+}
+]

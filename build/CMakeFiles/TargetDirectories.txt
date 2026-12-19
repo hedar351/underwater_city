@@ -1,0 +1,4 @@
+C:/Users/LOQ/Downloads/L6/Lecture6/build/CMakeFiles/OpenGL.SharedModule.dir
+C:/Users/LOQ/Downloads/L6/Lecture6/build/CMakeFiles/GLProject.dir
+C:/Users/LOQ/Downloads/L6/Lecture6/build/CMakeFiles/edit_cache.dir
+C:/Users/LOQ/Downloads/L6/Lecture6/build/CMakeFiles/rebuild_cache.dir
