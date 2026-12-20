@@ -492,4 +492,7 @@ CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj: \
  C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/core/Shape.h \
  C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Cube.h \
  C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Polygon.h \
- C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Textures.h
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Textures.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Layout.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/HarbourArea.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/ParkArea.h

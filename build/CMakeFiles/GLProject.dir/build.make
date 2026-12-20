@@ -146,11 +146,26 @@ CMakeFiles/GLProject.dir/GLProject/core/Shape.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/core/Shape.cpp.s"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\core\Shape.cpp -o CMakeFiles\GLProject.dir\GLProject\core\Shape.cpp.s
 
+CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj: CMakeFiles/GLProject.dir/flags.make
+CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
+CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Boat.cpp
+CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\Boat.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\Boat.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Boat.cpp
+
+CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Boat.cpp > CMakeFiles\GLProject.dir\GLProject\scene\Boat.cpp.i
+
+CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Boat.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\Boat.cpp.s
+
 CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj: CMakeFiles/GLProject.dir/flags.make
 CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/CabinHouse.cpp
 CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\CabinHouse.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\CabinHouse.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\CabinHouse.cpp
 
 CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.i: cmake_force
@@ -161,11 +176,86 @@ CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.s"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\CabinHouse.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\CabinHouse.cpp.s
 
+CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj: CMakeFiles/GLProject.dir/flags.make
+CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
+CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Carousel.cpp
+CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\Carousel.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\Carousel.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Carousel.cpp
+
+CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Carousel.cpp > CMakeFiles\GLProject.dir\GLProject\scene\Carousel.cpp.i
+
+CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Carousel.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\Carousel.cpp.s
+
+CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj: CMakeFiles/GLProject.dir/flags.make
+CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
+CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/CoralReef.cpp
+CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\CoralReef.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\CoralReef.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\CoralReef.cpp
+
+CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\CoralReef.cpp > CMakeFiles\GLProject.dir\GLProject\scene\CoralReef.cpp.i
+
+CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\CoralReef.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\CoralReef.cpp.s
+
+CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj: CMakeFiles/GLProject.dir/flags.make
+CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
+CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/FerrisWheel.cpp
+CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\FerrisWheel.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\FerrisWheel.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\FerrisWheel.cpp
+
+CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\FerrisWheel.cpp > CMakeFiles\GLProject.dir\GLProject\scene\FerrisWheel.cpp.i
+
+CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\FerrisWheel.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\FerrisWheel.cpp.s
+
+CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj: CMakeFiles/GLProject.dir/flags.make
+CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
+CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Harbour.cpp
+CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\Harbour.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\Harbour.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Harbour.cpp
+
+CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Harbour.cpp > CMakeFiles\GLProject.dir\GLProject\scene\Harbour.cpp.i
+
+CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Harbour.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\Harbour.cpp.s
+
+CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj: CMakeFiles/GLProject.dir/flags.make
+CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
+CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/HarbourOffice.cpp
+CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\HarbourOffice.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\HarbourOffice.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\HarbourOffice.cpp
+
+CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\HarbourOffice.cpp > CMakeFiles\GLProject.dir\GLProject\scene\HarbourOffice.cpp.i
+
+CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\HarbourOffice.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\HarbourOffice.cpp.s
+
 CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj: CMakeFiles/GLProject.dir/flags.make
 CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/HelmetHouse.cpp
 CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\HelmetHouse.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\HelmetHouse.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\HelmetHouse.cpp
 
 CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.i: cmake_force
@@ -176,11 +266,26 @@ CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.s"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\HelmetHouse.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\HelmetHouse.cpp.s
 
+CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj: CMakeFiles/GLProject.dir/flags.make
+CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
+CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Restaurant.cpp
+CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\Restaurant.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\Restaurant.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Restaurant.cpp
+
+CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Restaurant.cpp > CMakeFiles\GLProject.dir\GLProject\scene\Restaurant.cpp.i
+
+CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Restaurant.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\Restaurant.cpp.s
+
 CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj: CMakeFiles/GLProject.dir/flags.make
 CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Rocket.cpp
 CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\Rocket.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\Rocket.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Rocket.cpp
 
 CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.i: cmake_force
@@ -195,7 +300,7 @@ CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj: CMakeFiles/GLProject.di
 CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Seabed.cpp
 CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\Seabed.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\Seabed.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Seabed.cpp
 
 CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.i: cmake_force
@@ -210,7 +315,7 @@ CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj: CMakeFiles/GLProjec
 CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/ShellHouse.cpp
 CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\ShellHouse.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\ShellHouse.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\ShellHouse.cpp
 
 CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.i: cmake_force
@@ -225,7 +330,7 @@ CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj: CMakeFiles/GLProject
 CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Submarine.cpp
 CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\Submarine.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\Submarine.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Submarine.cpp
 
 CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.i: cmake_force
@@ -236,11 +341,26 @@ CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.s"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\Submarine.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\Submarine.cpp.s
 
+CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj: CMakeFiles/GLProject.dir/flags.make
+CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
+CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/TicketKiosk.cpp
+CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\TicketKiosk.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\TicketKiosk.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\TicketKiosk.cpp
+
+CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.i"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\TicketKiosk.cpp > CMakeFiles\GLProject.dir\GLProject\scene\TicketKiosk.cpp.i
+
+CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.s"
+	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\TicketKiosk.cpp -o CMakeFiles\GLProject.dir\GLProject\scene\TicketKiosk.cpp.s
+
 CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj: CMakeFiles/GLProject.dir/flags.make
 CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/TowerHouse.cpp
 CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\TowerHouse.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\TowerHouse.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\TowerHouse.cpp
 
 CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.i: cmake_force
@@ -255,7 +375,7 @@ CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj: CMakeFiles/GLProject.dir
 CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/World.cpp
 CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\scene\World.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\scene\World.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\scene\World.cpp
 
 CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.i: cmake_force
@@ -270,7 +390,7 @@ CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj: CMakeFiles/GLProject.dir/
 CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Cube.cpp
 CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\tools\Cube.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\tools\Cube.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\tools\Cube.cpp
 
 CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.i: cmake_force
@@ -285,7 +405,7 @@ CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.obj: CMakeFiles/GLProject.d
 CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Polygon.cpp
 CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\tools\Polygon.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\tools\Polygon.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\tools\Polygon.cpp
 
 CMakeFiles/GLProject.dir/GLProject/tools/Polygon.cpp.i: cmake_force
@@ -300,7 +420,7 @@ CMakeFiles/GLProject.dir/GLProject/tools/Textures.cpp.obj: CMakeFiles/GLProject.
 CMakeFiles/GLProject.dir/GLProject/tools/Textures.cpp.obj: CMakeFiles/GLProject.dir/includes_CXX.rsp
 CMakeFiles/GLProject.dir/GLProject/tools/Textures.cpp.obj: C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/tools/Textures.cpp
 CMakeFiles/GLProject.dir/GLProject/tools/Textures.cpp.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/GLProject.dir/GLProject/tools/Textures.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/GLProject.dir/GLProject/tools/Textures.cpp.obj"
 	C:\msys64\ucrt64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GLProject.dir/GLProject/tools/Textures.cpp.obj -MF CMakeFiles\GLProject.dir\GLProject\tools\Textures.cpp.obj.d -o CMakeFiles\GLProject.dir\GLProject\tools\Textures.cpp.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\GLProject\tools\Textures.cpp
 
 CMakeFiles/GLProject.dir/GLProject/tools/Textures.cpp.i: cmake_force
@@ -315,7 +435,7 @@ CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.obj: CMakeFiles/GLProjec
 CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.obj: CMakeFiles/GLProject.dir/includes_C.rsp
 CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.obj: C:/Users/LOQ/Downloads/L6/Lecture6/OpenGL.SharedModule/src/glad.c
 CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.obj: CMakeFiles/GLProject.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.obj"
 	C:\msys64\ucrt64\bin\gcc.exe $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.obj -MF CMakeFiles\GLProject.dir\OpenGL.SharedModule\src\glad.c.obj.d -o CMakeFiles\GLProject.dir\OpenGL.SharedModule\src\glad.c.obj -c C:\Users\LOQ\Downloads\L6\Lecture6\OpenGL.SharedModule\src\glad.c
 
 CMakeFiles/GLProject.dir/OpenGL.SharedModule/src/glad.c.i: cmake_force
@@ -333,12 +453,20 @@ GLProject_OBJECTS = \
 "CMakeFiles/GLProject.dir/GLProject/core/Collision.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/core/Renderer.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/core/Shape.cpp.obj" \
+"CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj" \
+"CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj" \
+"CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj" \
+"CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj" \
+"CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj" \
+"CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj" \
+"CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj" \
+"CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj" \
 "CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj" \
@@ -354,12 +482,20 @@ GLProject.exe: CMakeFiles/GLProject.dir/GLProject/core/CameraRig.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/core/Collision.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/core/Renderer.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/core/Shape.cpp.obj
+GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj
+GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj
+GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj
+GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj
+GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj
+GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj
+GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/Rocket.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/Seabed.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/ShellHouse.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj
+GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/TowerHouse.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj
 GLProject.exe: CMakeFiles/GLProject.dir/GLProject/tools/Cube.cpp.obj
@@ -371,7 +507,7 @@ GLProject.exe: libOpenGL.SharedModule.a
 GLProject.exe: CMakeFiles/GLProject.dir/linkLibs.rsp
 GLProject.exe: CMakeFiles/GLProject.dir/objects1.rsp
 GLProject.exe: CMakeFiles/GLProject.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Linking CXX executable GLProject.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\LOQ\Downloads\L6\Lecture6\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Linking CXX executable GLProject.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\GLProject.dir\link.txt --verbose=$(VERBOSE)
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold "Syncing GLProject directory contents and assets to build output..."
 	"C:\Program Files\CMake\bin\cmake.exe" -E copy_directory C:/Users/LOQ/Downloads/L6/Lecture6/GLProject C:/Users/LOQ/Downloads/L6/Lecture6/build

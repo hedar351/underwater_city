@@ -261,6 +261,30 @@ GLProject/core/Shape.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/core/Shape.cpp.s
 .PHONY : GLProject/core/Shape.cpp.s
 
+GLProject/scene/Boat.obj: GLProject/scene/Boat.cpp.obj
+.PHONY : GLProject/scene/Boat.obj
+
+# target to build an object file
+GLProject/scene/Boat.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj
+.PHONY : GLProject/scene/Boat.cpp.obj
+
+GLProject/scene/Boat.i: GLProject/scene/Boat.cpp.i
+.PHONY : GLProject/scene/Boat.i
+
+# target to preprocess a source file
+GLProject/scene/Boat.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.i
+.PHONY : GLProject/scene/Boat.cpp.i
+
+GLProject/scene/Boat.s: GLProject/scene/Boat.cpp.s
+.PHONY : GLProject/scene/Boat.s
+
+# target to generate assembly for a file
+GLProject/scene/Boat.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.s
+.PHONY : GLProject/scene/Boat.cpp.s
+
 GLProject/scene/CabinHouse.obj: GLProject/scene/CabinHouse.cpp.obj
 .PHONY : GLProject/scene/CabinHouse.obj
 
@@ -285,6 +309,126 @@ GLProject/scene/CabinHouse.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.s
 .PHONY : GLProject/scene/CabinHouse.cpp.s
 
+GLProject/scene/Carousel.obj: GLProject/scene/Carousel.cpp.obj
+.PHONY : GLProject/scene/Carousel.obj
+
+# target to build an object file
+GLProject/scene/Carousel.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj
+.PHONY : GLProject/scene/Carousel.cpp.obj
+
+GLProject/scene/Carousel.i: GLProject/scene/Carousel.cpp.i
+.PHONY : GLProject/scene/Carousel.i
+
+# target to preprocess a source file
+GLProject/scene/Carousel.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.i
+.PHONY : GLProject/scene/Carousel.cpp.i
+
+GLProject/scene/Carousel.s: GLProject/scene/Carousel.cpp.s
+.PHONY : GLProject/scene/Carousel.s
+
+# target to generate assembly for a file
+GLProject/scene/Carousel.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.s
+.PHONY : GLProject/scene/Carousel.cpp.s
+
+GLProject/scene/CoralReef.obj: GLProject/scene/CoralReef.cpp.obj
+.PHONY : GLProject/scene/CoralReef.obj
+
+# target to build an object file
+GLProject/scene/CoralReef.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj
+.PHONY : GLProject/scene/CoralReef.cpp.obj
+
+GLProject/scene/CoralReef.i: GLProject/scene/CoralReef.cpp.i
+.PHONY : GLProject/scene/CoralReef.i
+
+# target to preprocess a source file
+GLProject/scene/CoralReef.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.i
+.PHONY : GLProject/scene/CoralReef.cpp.i
+
+GLProject/scene/CoralReef.s: GLProject/scene/CoralReef.cpp.s
+.PHONY : GLProject/scene/CoralReef.s
+
+# target to generate assembly for a file
+GLProject/scene/CoralReef.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.s
+.PHONY : GLProject/scene/CoralReef.cpp.s
+
+GLProject/scene/FerrisWheel.obj: GLProject/scene/FerrisWheel.cpp.obj
+.PHONY : GLProject/scene/FerrisWheel.obj
+
+# target to build an object file
+GLProject/scene/FerrisWheel.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj
+.PHONY : GLProject/scene/FerrisWheel.cpp.obj
+
+GLProject/scene/FerrisWheel.i: GLProject/scene/FerrisWheel.cpp.i
+.PHONY : GLProject/scene/FerrisWheel.i
+
+# target to preprocess a source file
+GLProject/scene/FerrisWheel.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.i
+.PHONY : GLProject/scene/FerrisWheel.cpp.i
+
+GLProject/scene/FerrisWheel.s: GLProject/scene/FerrisWheel.cpp.s
+.PHONY : GLProject/scene/FerrisWheel.s
+
+# target to generate assembly for a file
+GLProject/scene/FerrisWheel.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.s
+.PHONY : GLProject/scene/FerrisWheel.cpp.s
+
+GLProject/scene/Harbour.obj: GLProject/scene/Harbour.cpp.obj
+.PHONY : GLProject/scene/Harbour.obj
+
+# target to build an object file
+GLProject/scene/Harbour.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj
+.PHONY : GLProject/scene/Harbour.cpp.obj
+
+GLProject/scene/Harbour.i: GLProject/scene/Harbour.cpp.i
+.PHONY : GLProject/scene/Harbour.i
+
+# target to preprocess a source file
+GLProject/scene/Harbour.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.i
+.PHONY : GLProject/scene/Harbour.cpp.i
+
+GLProject/scene/Harbour.s: GLProject/scene/Harbour.cpp.s
+.PHONY : GLProject/scene/Harbour.s
+
+# target to generate assembly for a file
+GLProject/scene/Harbour.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.s
+.PHONY : GLProject/scene/Harbour.cpp.s
+
+GLProject/scene/HarbourOffice.obj: GLProject/scene/HarbourOffice.cpp.obj
+.PHONY : GLProject/scene/HarbourOffice.obj
+
+# target to build an object file
+GLProject/scene/HarbourOffice.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj
+.PHONY : GLProject/scene/HarbourOffice.cpp.obj
+
+GLProject/scene/HarbourOffice.i: GLProject/scene/HarbourOffice.cpp.i
+.PHONY : GLProject/scene/HarbourOffice.i
+
+# target to preprocess a source file
+GLProject/scene/HarbourOffice.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.i
+.PHONY : GLProject/scene/HarbourOffice.cpp.i
+
+GLProject/scene/HarbourOffice.s: GLProject/scene/HarbourOffice.cpp.s
+.PHONY : GLProject/scene/HarbourOffice.s
+
+# target to generate assembly for a file
+GLProject/scene/HarbourOffice.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.s
+.PHONY : GLProject/scene/HarbourOffice.cpp.s
+
 GLProject/scene/HelmetHouse.obj: GLProject/scene/HelmetHouse.cpp.obj
 .PHONY : GLProject/scene/HelmetHouse.obj
 
@@ -308,6 +452,30 @@ GLProject/scene/HelmetHouse.s: GLProject/scene/HelmetHouse.cpp.s
 GLProject/scene/HelmetHouse.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.s
 .PHONY : GLProject/scene/HelmetHouse.cpp.s
+
+GLProject/scene/Restaurant.obj: GLProject/scene/Restaurant.cpp.obj
+.PHONY : GLProject/scene/Restaurant.obj
+
+# target to build an object file
+GLProject/scene/Restaurant.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj
+.PHONY : GLProject/scene/Restaurant.cpp.obj
+
+GLProject/scene/Restaurant.i: GLProject/scene/Restaurant.cpp.i
+.PHONY : GLProject/scene/Restaurant.i
+
+# target to preprocess a source file
+GLProject/scene/Restaurant.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.i
+.PHONY : GLProject/scene/Restaurant.cpp.i
+
+GLProject/scene/Restaurant.s: GLProject/scene/Restaurant.cpp.s
+.PHONY : GLProject/scene/Restaurant.s
+
+# target to generate assembly for a file
+GLProject/scene/Restaurant.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.s
+.PHONY : GLProject/scene/Restaurant.cpp.s
 
 GLProject/scene/Rocket.obj: GLProject/scene/Rocket.cpp.obj
 .PHONY : GLProject/scene/Rocket.obj
@@ -404,6 +572,30 @@ GLProject/scene/Submarine.s: GLProject/scene/Submarine.cpp.s
 GLProject/scene/Submarine.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.s
 .PHONY : GLProject/scene/Submarine.cpp.s
+
+GLProject/scene/TicketKiosk.obj: GLProject/scene/TicketKiosk.cpp.obj
+.PHONY : GLProject/scene/TicketKiosk.obj
+
+# target to build an object file
+GLProject/scene/TicketKiosk.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj
+.PHONY : GLProject/scene/TicketKiosk.cpp.obj
+
+GLProject/scene/TicketKiosk.i: GLProject/scene/TicketKiosk.cpp.i
+.PHONY : GLProject/scene/TicketKiosk.i
+
+# target to preprocess a source file
+GLProject/scene/TicketKiosk.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.i
+.PHONY : GLProject/scene/TicketKiosk.cpp.i
+
+GLProject/scene/TicketKiosk.s: GLProject/scene/TicketKiosk.cpp.s
+.PHONY : GLProject/scene/TicketKiosk.s
+
+# target to generate assembly for a file
+GLProject/scene/TicketKiosk.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GLProject.dir\build.make CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.s
+.PHONY : GLProject/scene/TicketKiosk.cpp.s
 
 GLProject/scene/TowerHouse.obj: GLProject/scene/TowerHouse.cpp.obj
 .PHONY : GLProject/scene/TowerHouse.obj
@@ -937,12 +1129,33 @@ help:
 	@echo ... GLProject/core/Shape.obj
 	@echo ... GLProject/core/Shape.i
 	@echo ... GLProject/core/Shape.s
+	@echo ... GLProject/scene/Boat.obj
+	@echo ... GLProject/scene/Boat.i
+	@echo ... GLProject/scene/Boat.s
 	@echo ... GLProject/scene/CabinHouse.obj
 	@echo ... GLProject/scene/CabinHouse.i
 	@echo ... GLProject/scene/CabinHouse.s
+	@echo ... GLProject/scene/Carousel.obj
+	@echo ... GLProject/scene/Carousel.i
+	@echo ... GLProject/scene/Carousel.s
+	@echo ... GLProject/scene/CoralReef.obj
+	@echo ... GLProject/scene/CoralReef.i
+	@echo ... GLProject/scene/CoralReef.s
+	@echo ... GLProject/scene/FerrisWheel.obj
+	@echo ... GLProject/scene/FerrisWheel.i
+	@echo ... GLProject/scene/FerrisWheel.s
+	@echo ... GLProject/scene/Harbour.obj
+	@echo ... GLProject/scene/Harbour.i
+	@echo ... GLProject/scene/Harbour.s
+	@echo ... GLProject/scene/HarbourOffice.obj
+	@echo ... GLProject/scene/HarbourOffice.i
+	@echo ... GLProject/scene/HarbourOffice.s
 	@echo ... GLProject/scene/HelmetHouse.obj
 	@echo ... GLProject/scene/HelmetHouse.i
 	@echo ... GLProject/scene/HelmetHouse.s
+	@echo ... GLProject/scene/Restaurant.obj
+	@echo ... GLProject/scene/Restaurant.i
+	@echo ... GLProject/scene/Restaurant.s
 	@echo ... GLProject/scene/Rocket.obj
 	@echo ... GLProject/scene/Rocket.i
 	@echo ... GLProject/scene/Rocket.s
@@ -955,6 +1168,9 @@ help:
 	@echo ... GLProject/scene/Submarine.obj
 	@echo ... GLProject/scene/Submarine.i
 	@echo ... GLProject/scene/Submarine.s
+	@echo ... GLProject/scene/TicketKiosk.obj
+	@echo ... GLProject/scene/TicketKiosk.i
+	@echo ... GLProject/scene/TicketKiosk.s
 	@echo ... GLProject/scene/TowerHouse.obj
 	@echo ... GLProject/scene/TowerHouse.i
 	@echo ... GLProject/scene/TowerHouse.s

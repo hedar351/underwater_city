@@ -127,15 +127,57 @@
 },
 {
   "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\Boat.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\Boat.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Boat.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/Boat.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
   "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\CabinHouse.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\CabinHouse.cpp",
   "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/CabinHouse.cpp",
   "output": "CMakeFiles/GLProject.dir/GLProject/scene/CabinHouse.cpp.obj"
 },
 {
   "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\Carousel.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\Carousel.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Carousel.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/Carousel.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\CoralReef.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\CoralReef.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/CoralReef.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/CoralReef.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\FerrisWheel.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\FerrisWheel.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/FerrisWheel.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/FerrisWheel.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\Harbour.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\Harbour.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Harbour.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/Harbour.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\HarbourOffice.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\HarbourOffice.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/HarbourOffice.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/HarbourOffice.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
   "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\HelmetHouse.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\HelmetHouse.cpp",
   "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/HelmetHouse.cpp",
   "output": "CMakeFiles/GLProject.dir/GLProject/scene/HelmetHouse.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\Restaurant.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\Restaurant.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Restaurant.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/Restaurant.cpp.obj"
 },
 {
   "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
@@ -160,6 +202,12 @@
   "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\Submarine.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\Submarine.cpp",
   "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Submarine.cpp",
   "output": "CMakeFiles/GLProject.dir/GLProject/scene/Submarine.cpp.obj"
+},
+{
+  "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\GLProject.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\GLProject.dir\\GLProject\\scene\\TicketKiosk.cpp.obj -c C:\\Users\\LOQ\\Downloads\\L6\\Lecture6\\GLProject\\scene\\TicketKiosk.cpp",
+  "file": "C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/TicketKiosk.cpp",
+  "output": "CMakeFiles/GLProject.dir/GLProject/scene/TicketKiosk.cpp.obj"
 },
 {
   "directory": "C:/Users/LOQ/Downloads/L6/Lecture6/build",

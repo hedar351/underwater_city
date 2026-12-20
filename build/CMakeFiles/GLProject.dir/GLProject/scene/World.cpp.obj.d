@@ -519,4 +519,15 @@ CMakeFiles/GLProject.dir/GLProject/scene/World.cpp.obj: \
  C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Pose.h \
  C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/HelmetHouse.h \
  C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/ShellHouse.h \
- C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/TowerHouse.h
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/TowerHouse.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Layout.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Restaurant.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Harbour.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/HarbourArea.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/HarbourOffice.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Boat.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/ParkArea.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/FerrisWheel.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/Carousel.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/TicketKiosk.h \
+ C:/Users/LOQ/Downloads/L6/Lecture6/GLProject/scene/CoralReef.h
